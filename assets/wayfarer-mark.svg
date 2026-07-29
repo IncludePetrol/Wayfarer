@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-label="Wayfarer">
+  <title>Wayfarer</title>
+  <!--
+    The mark: two chevrons climbing, in the stock Elite HUD orange.
+
+    Geometry matches tools/make_icon.py exactly, so the logo, the .exe icon and the
+    tray icon are one shape rather than three that drifted apart. Monoline with round
+    caps, no fill: it survives being scaled down to a 16px tray slot, and it prints.
+  -->
+  <g fill="none" stroke="#FF7100" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 52 L50 30 L80 52"/>
+    <path d="M20 78 L50 56 L80 78"/>
+  </g>
+</svg>

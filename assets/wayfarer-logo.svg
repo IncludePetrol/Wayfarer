@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 108" width="1136" height="216" role="img" aria-label="Wayfarer">
+  <title>Wayfarer</title>
+  <!--
+    Horizontal lockup: the mark, then the wordmark.
+
+    The letters are drawn as paths rather than set in a typeface. An SVG that calls for
+    a font renders in whatever the viewer happens to have installed, which for a logo
+    means it is wrong on most machines - and GitHub, where this is headed, installs
+    nothing. Paths look the same everywhere.
+
+    One monoline weight throughout, so the wordmark reads as the same object drawn
+    smaller rather than as text placed beside a picture.
+  -->
+  <g fill="none" stroke="#FF7100" stroke-linecap="round" stroke-linejoin="round">
+
+    <!--
+      Mark, enlarged about its own centre so it holds its own beside eight letters.
+      The stroke is pre-divided by the scale, which keeps its drawn weight in step
+      with the wordmark instead of fattening with the shape.
+    -->
+    <g transform="translate(50 54) scale(1.35) translate(-50 -54)" stroke-width="7.8">
+      <path d="M20 52 L50 30 L80 52"/>
+      <path d="M20 78 L50 56 L80 78"/>
+    </g>
+
+    <!--
+      Wordmark: cap height 56, one glyph per group.
+
+      The offsets are not advance widths and are not spaced by eye. Equal gaps read as
+      unequal here, because these glyphs do not end in flat edges - F followed by A
+      leaves a wide diagonal void, while E facing R closes up between two full stems.
+      Each offset was solved so that every adjacent pair traps the same area of white,
+      subject to eight units of daylight surviving in the tightest row. Three pairs are
+      held apart by that clearance rather than by area: YF, FA and ER cannot be closed
+      further without the strokes touching.
+    -->
+    <g stroke-width="9" transform="translate(130 26)">
+      <g transform="translate(0 0)">      <!-- W -->
+        <path d="M0 0 L13 56 L26 18 L39 56 L52 0"/>
+      </g>
+      <g transform="translate(64 0)">     <!-- A -->
+        <path d="M0 56 L22 0 L44 56"/>
+        <path d="M8 38 L36 38"/>
+      </g>
+      <g transform="translate(111 0)">    <!-- Y -->
+        <path d="M0 0 L22 30 L44 0"/>
+        <path d="M22 30 L22 56"/>
+      </g>
+      <g transform="translate(172 0)">    <!-- F -->
+        <path d="M0 56 L0 0 L36 0"/>
+        <path d="M0 28 L30 28"/>
+      </g>
+      <g transform="translate(208 0)">    <!-- A -->
+        <path d="M0 56 L22 0 L44 56"/>
+        <path d="M8 38 L36 38"/>
+      </g>
+      <g transform="translate(270 0)">    <!-- R -->
+        <path d="M0 56 L0 0"/>
+        <path d="M0 0 L24 0 A15 15 0 0 1 24 30 L0 30"/>
+        <path d="M20 30 L42 56"/>
+      </g>
+      <g transform="translate(334 0)">    <!-- E -->
+        <path d="M38 0 L0 0 L0 56 L38 56"/>
+        <path d="M0 28 L28 28"/>
+      </g>
+      <g transform="translate(389 0)">    <!-- R -->
+        <path d="M0 56 L0 0"/>
+        <path d="M0 0 L24 0 A15 15 0 0 1 24 30 L0 30"/>
+        <path d="M20 30 L42 56"/>
+      </g>
+    </g>
+  </g>
+</svg>

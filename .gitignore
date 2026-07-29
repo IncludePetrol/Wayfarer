@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+*.png
+!docs/*.png
+.claude/
+
+# Written by packaging/build.py from wayfarer/__init__.py; the icon it pairs with is
+# committed, because rebuilding it needs a Qt install and its output should not drift.
+packaging/version_info.txt

@@ -1,0 +1,4 @@
+PySide6-Essentials>=6.6
+# Ships Qt's speech module, which the voice assistant talks to Windows through.
+# Without it Wayfarer runs perfectly well, just silently.
+PySide6-Addons>=6.6
